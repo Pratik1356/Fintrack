@@ -5,10 +5,12 @@ A modern, responsive Personal Finance Tracker built using HTML, CSS, and JavaScr
 📸 Screenshots
 🔐 Login Page
 Secure login interface
+
 📝 Register Page
 Create a new account
 Form validation
 Password confirmation
+
 📊 Dashboard
 Balance Summary
 Income & Expense Cards
@@ -37,7 +39,6 @@ Chart.js
 Local Storage API
 Remix Icons
 
-
 📌 How to Use
 Register
 Create a new account using your name, email, and password.
@@ -56,6 +57,16 @@ Filter Income or Expense.
 Theme
 Switch between Light and Dark mode.
 
+
+📊 Dashboard Includes
+Total Balance
+Total Income
+Total Expense
+Recent Transactions
+Doughnut Chart
+Search Bar
+Filter Dropdown
+
 💾 Local Storage
 
 The application stores:
@@ -63,9 +74,7 @@ User Accounts
 Logged-in User
 Transactions
 Theme Preference
-
 All data is saved in the browser using Local Storage.
-
 
 🔮 Future Improvements
 Export Transactions to PDF
@@ -81,5 +90,4 @@ Authentication with Firebase
 Notifications
 
 👨‍💻 Author
-
 Pratik Singh
